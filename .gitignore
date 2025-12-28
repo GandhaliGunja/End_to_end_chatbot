@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual envs
+venv/
+.env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment / secrets
+.env.local
+*.env
+*.key
+*.pem
+
+# Big data
+data/
+datasets/
+*.csv
+*.parquet
+*.db
+*.sqlite
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Data
+sample_data/
+*.csv
+*.db
+
+# IDE
+.vscode/
+.idea/
